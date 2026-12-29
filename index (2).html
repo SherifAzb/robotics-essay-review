@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Robotics Final Exams — Essay Questions & Model Answers</title>
+<style>
+:root{--ink:#172033;--muted:#64748b;--line:#dbe3ee;--blue:#1d4ed8;--pale:#eff6ff;--green:#166534;--greenbg:#f0fdf4;--paper:#fff;--bg:#f4f7fb}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.62}
+.wrapper{max-width:980px;margin:32px auto;padding:0 18px 48px}
+header{background:linear-gradient(135deg,#10233f,#1e40af);color:#fff;border-radius:18px;padding:30px 32px;margin-bottom:22px}
+header h1{margin:0 0 8px;font-size:28px;line-height:1.25}
+header p{margin:5px 0;color:#e0eaff}
+.ar{direction:rtl;text-align:right;font-family:Tahoma,Arial,sans-serif}
+.note{background:#fff;border:1px solid var(--line);border-radius:12px;padding:15px 18px;margin:16px 0 22px}
+.note strong{color:var(--blue)}
+.section-title{font-size:21px;margin:28px 0 12px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;margin:13px 0;overflow:hidden;box-shadow:0 3px 12px rgba(15,23,42,.04)}
+.card h2{font-size:18px;margin:0;padding:16px 19px;background:#f8fafc;border-bottom:1px solid var(--line)}
+.content{padding:16px 20px 18px}
+.answer{margin:0 0 12px}
+.answer li{margin:5px 0}
+.hint{background:var(--greenbg);border-left:4px solid #22c55e;padding:10px 13px;border-radius:7px;margin-top:13px}
+.hint b{color:var(--green)}
+.compare{width:100%;border-collapse:collapse;margin:12px 0}
+.compare th,.compare td{border:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+.compare th{background:#eff6ff}
+.small{color:var(--muted);font-size:13px}
+.tag{display:inline-block;background:#eaf1ff;color:#1e40af;border-radius:20px;padding:2px 9px;font-size:12px;margin:2px}
+footer{color:var(--muted);font-size:13px;margin-top:26px;border-top:1px solid var(--line);padding-top:14px}
+@media print{body{background:#fff}.wrapper{max-width:none;margin:0;padding:0 8px}.card{break-inside:avoid;box-shadow:none}header{background:#17345f!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.hint,.compare th{ -webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<div class="wrapper">
+<header>
+<h1>Robotics Final Exams<br>Essay Questions & Model Answers</h1>
+<p>One organized collection — repeated questions merged, answers simplified for memorization.</p>
+<p class="ar">الإجابات بالإنجليزي وبصياغة سهلة للحفظ، وتحت كل إجابة كلمات مفتاحية تساعدك تفتكري النقاط.</p>
+</header>
+
+<div class="note ar">
+<strong>طريقة المذاكرة:</strong> احفظي الإجابة الأساسية بالإنجليزي. الـ <b>KEYWORDS</b> تحت كل سؤال للمراجعة السريعة، ومش لازم تكتبيها كجملة في الامتحان. الأسئلة المتشابهة اتجمعت في سؤال واحد من غير تكرار.
+</div>
+
+<h2 class="section-title">Part 1 — Sensors</h2>
+
+<section class="card">
+<h2>1. What are the different types of proximity switches and how do they work?</h2>
+<div class="content">
+<p class="answer">There are three basic types of proximity switches:</p>
+<ol class="answer">
+<li><b>Inductive:</b> It detects metallic objects. Its operation is based on a change in magnetic inductance when a metal object approaches the sensor.</li>
+<li><b>Capacitive:</b> It detects metallic and non-metallic objects. Its operation is based on a change in capacitance when the object approaches the sensor.</li>
+<li><b>Magnetic:</b> It detects magnetic fields. Its operation is based on a change in magnetic flux.</li>
+</ol>
+<p>Proximity switches detect an object's presence <b>without physical contact</b>.</p>
+<div class="hint"><b>KEYWORDS:</b> Inductive = metal / inductance • Capacitive = metal + non-metal / capacitance • Magnetic = magnetic flux • Non-contact detection.</div>
+</div>
+</section>
+
+<section class="card">
+<h2>2. Write three differences between inductive and capacitive proximity switches.</h2>
+<div class="content">
+<table class="compare">
+<tr><th>Inductive proximity switch</th><th>Capacitive proximity switch</th></tr>
+<tr><td>Detects metallic objects.</td><td>Detects metallic and non-metallic objects.</td></tr>
+<tr><td>Works by a change in magnetic inductance.</td><td>Works by a change in capacitance.</td></tr>
+<tr><td>Uses a coil and a ferrous metallic core to produce a magnetic field.</td><td>Uses a sensing plate; the nearby object changes the capacitance.</td></tr>
+</table>
+<div class="hint"><b>KEYWORDS:</b> Inductive → metal, coil, inductance. Capacitive → metal/non-metal, plates, capacitance.</div>
+</div>
+</section>
+
+<section class="card">
+<h2>3. What are the three basic types of photoelectric switches?</h2>
+<div class="content">
+<ol class="answer">
+<li><b>Through-beam:</b> The emitter and receiver are in separate housings and face each other. The object is detected when it interrupts the light beam. It has the longest sensing distance.</li>
+<li><b>Retro-reflective:</b> The emitter and receiver are in the same housing. A reflector sends the light beam back to the receiver. An object is detected when it interrupts the beam.</li>
+<li><b>Diffuse-reflective:</b> The emitter and receiver are in the same housing. The light is reflected directly from the detected object back to the receiver.</li>
+</ol>
+<div class="hint"><b>KEYWORDS:</b> Through = separate + beam interruption • Retro = same housing + reflector • Diffuse = same housing + object reflection.</div>
+</div>
+</section>
+
+<section class="card">
+<h2>4. What are the different sensing principles used in tactile sensors?</h2>
+<div class="content">
+<p class="answer">Tactile sensors detect touch and contact force. The main sensing principles are:</p>
+<ol class="answer">
+<li><b>Deformation-based:</b> The material deforms under an external force. Strain gauges convert the deformation into an electrical signal.</li>
+<li><b>Resistive:</b> Electrical resistance changes when pressure is applied to the material between two electrodes.</li>
+<li><b>Capacitive:</b> Applied force changes the capacitance by changing the distance or area of the capacitor plates.</li>
+<li><b>Optical:</b> The received light intensity changes with displacement and applied force.</li>
+<li><b>Magnetic:</b> Sensing is based on changes in magnetic flux density or magnetic coupling.</li>
+<li><b>Mechanical:</b> Mechanical micro-switches change between ON and OFF states.</li>
+</ol>
+<div class="hint"><b>KEYWORDS:</b> Deformation → strain gauge • Resistive → resistance • Capacitive → capacitance • Optical → light intensity • Magnetic → magnetic flux • Mechanical → ON/OFF switch.</div>
+</div>
+</section>
+
+<section class="card">
+<h2>5. What are the limitations / main problems of sonar sensors in robotics?</h2>
+<div class="content">
+<p class="answer">The main problems of sonar sensors are:</p>
+<ol class="answer">
+<li><b>Reflection errors:</b> Sound may reflect away from the sensor, so the obstacle may appear farther away or may not be detected.</li>
+<li><b>Interference:</b> One sonar sensor may receive the signal emitted by another sensor, causing an incorrect distance measurement or false obstacle detection.</li>
+<li><b>Multiple reflections:</b> In complex environments, sound may bounce several times and cause range errors or false detection.</li>
+</ol>
+<div class="hint"><b>KEYWORDS:</b> Reflection → wrong/far distance or missed object • Interference → another sensor's signal • Multiple reflections → false detection.</div>
+</div>
+</section>
+
+<section class="card">
+<h2>6. Explain the operation of an infrared (IR) sensor.</h2>
+<div class="content">
+<p class="answer">An IR distance sensor uses a pulsed infrared LED to emit infrared light toward an object. The light is reflected from the object and received by a detector array. The receiving angle changes according to the distance to the object, so the sensor uses this angle to estimate the distance.</p>
+<div class="hint"><b>KEYWORDS:</b> Pulsed IR LED → object → reflected beam → detector array → receiving angle → distance.</div>
+</div>
+</section>
+
+<h2 class="section-title">Part 2 — Encoders & Speed Measurement</h2>
+
+<section class="card">
+<h2>7. What are two differences between incremental and absolute encoders?</h2>
+<div class="content">
+<table class="compare">
+<tr><th>Incremental encoder</th><th>Absolute encoder</th></tr>
+<tr><td>Provides relative position by generating pulses that represent a change in position.</td><td>Provides the actual angular or linear position directly as a digital code.</td></tr>
+<tr><td>Does not have a fixed reference position, so it usually needs homing after power-up.</td><td>Has a unique code for each position and can retain the position information after power is restored; homing is not normally required.</td></tr>
+</table>
+<div class="hint"><b>KEYWORDS:</b> Incremental = relative + pulses + homing • Absolute = actual position + unique digital code + no homing normally.</div>
+</div>
+</section>
+
+<section class="card">
+<h2>8. How does an incremental encoder determine the direction of movement?</h2>
+<div class="content">
+<p class="answer">A two-channel incremental encoder produces two pulse signals, A and B, that are 90° out of phase. The direction of rotation is determined by checking which channel leads the other. If A leads B, the shaft rotates in one direction; if B leads A, it rotates in the opposite direction.</p>
+<div class="hint"><b>KEYWORDS:</b> Two channels A & B → 90° phase shift → leading channel → direction.</div>
+</div>
+</section>
+
+<section class="card">
+<h2>9. Explain the operation of a tachometer.</h2>
+<div class="content">
+<p class="answer">A tachometer measures the angular velocity of a rotating shaft. A DC tachometer works like a DC generator with a permanent-magnet field. Since the magnetic field is constant, its output voltage is proportional to the rotor's angular velocity. It is used to measure speed directly.</p>
+<div class="hint"><b>KEYWORDS:</b> Measures angular velocity → DC generator → permanent magnets → output voltage proportional to speed.</div>
+</div>
+</section>
+
+<h2 class="section-title">Part 3 — Motors & Gearing</h2>
+
+<section class="card">
+<h2>10. What are the three types of electric motors discussed in the lectures?</h2>
+<div class="content">
+<ol class="answer">
+<li><b>DC motor:</b> Provides continuous rotational motion. Its speed can be controlled by changing the supply voltage, and its direction can be reversed by reversing the polarity.</li>
+<li><b>Stepper motor:</b> Rotates in fixed steps. It is controlled by switching its coils ON and OFF in sequence. Each input pulse moves the motor by a specific step angle.</li>
+<li><b>Servo motor:</b> A DC motor with position control and feedback. A control circuit checks the actual position and corrects errors.</li>
+</ol>
+<div class="hint"><b>KEYWORDS:</b> DC = continuous rotation • Stepper = pulses + steps + sequential coils • Servo = position control + feedback + closed loop.</div>
+</div>
+</section>
+
+<section class="card">
+<h2>11. What is the purpose of gearing in robotics?</h2>
+<div class="content">
+<p class="answer">Gearing is used to match the motor speed and torque to the robot's requirements. A gearbox can reduce the motor's high speed and increase the output torque. This helps the robot move a load at a suitable speed.</p>
+<div class="hint"><b>KEYWORDS:</b> Match speed and torque → reduce speed → increase torque → carry the load.</div>
+</div>
+</section>
+
+<section class="card">
+<h2>12. Explain how the gear-shaped toothed stepper motor works.</h2>
+<div class="content">
+<p class="answer">The motor has a toothed steel rotor and several electromagnets around it. When one electromagnet is energized, it attracts the nearest rotor teeth. The electromagnets are then energized one after another in sequence, pulling the rotor to the next position. Each change produces a small step, giving smoother and more precise movement. Repeating the sequence completes a full rotation.</p>
+<div class="hint"><b>KEYWORDS:</b> Toothed rotor → electromagnets → sequential energizing → teeth alignment → small steps → full rotation.</div>
+</div>
+</section>
+
+<section class="card">
+<h2>13. Write three differences between a DC motor and a servo motor.</h2>
+<div class="content">
+<table class="compare">
+<tr><th>DC motor</th><th>Servo motor</th></tr>
+<tr><td>Normally operates without built-in position feedback (open-loop when used alone).</td><td>Uses position feedback, so it works as a closed-loop system.</td></tr>
+<tr><td>Usually used for continuous rotation.</td><td>Usually used to move to and hold a commanded position.</td></tr>
+<tr><td>Speed and direction are controlled by the supply voltage and polarity.</td><td>The control circuit compares the commanded position with the actual position and corrects errors.</td></tr>
+</table>
+<div class="hint"><b>KEYWORDS:</b> DC = continuous rotation + no position feedback • Servo = target position + potentiometer feedback + correction.</div>
+</div>
+</section>
+
+<div class="note">
+<strong>Quick revision — most repeated ideas:</strong><br>
+<span class="tag">Encoders</span><span class="tag">Sonar limitations</span><span class="tag">Tactile sensors</span><span class="tag">Proximity switches</span><span class="tag">Photoelectric switches</span><span class="tag">Stepper motor</span><span class="tag">DC vs Servo</span>
+<p class="small">The question wording has been merged across the supplied final-exam pages. The answers follow the lecture notes and use simplified English; small wording differences in the exam do not change the key ideas.</p>
+</div>
+
+<footer>
+<p><b>Lecture references:</b> Lecture 3 — Proximity switches and photoelectric switches (approximately slides 13–37). Lecture 4 — Encoders, sonar, infrared sensors, tachometers and tactile sensors (approximately slides 8–42). Lecture 5 — DC, stepper and servo motors, and gearing (approximately slides 14–43).</p>
+<p>Robotics — Final Exam Essay Review</p>
+</footer>
+</div>
+</body>
+</html>
